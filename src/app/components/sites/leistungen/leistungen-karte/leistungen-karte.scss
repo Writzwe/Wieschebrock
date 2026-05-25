@@ -1,0 +1,193 @@
+.service-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  background: white;
+
+  border-radius: 28px;
+
+  overflow: hidden;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+
+//   transition: 0.3s;
+}
+
+
+.service-image {
+  height: 260px;
+
+  img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+  }
+}
+
+.service-content {
+  position: relative;
+
+  padding: 42px;
+
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 26px;
+  align-items: start;
+}
+
+.icon-circle {
+  width: 82px;
+  height: 82px;
+
+  min-width: 82px;
+
+  border-radius: 50%;
+
+  background: #f7f4f1;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+     border-radius: 50%;
+  }
+}
+
+.service-text {
+
+  h3 {
+    font-size: 36px;
+    font-weight: 800;
+
+    color: var(--primary-blue);
+
+    margin-bottom: 16px;
+  }
+
+  p {
+    color: #444;
+
+    font-size: 18px;
+    line-height: 1.7;
+
+    max-width: 420px;
+  }
+}
+
+.line {
+  width: 70px;
+  height: 4px;
+
+  border-radius: 999px;
+
+  background: var(--primary-red);
+
+  margin-bottom: 24px;
+}
+
+.service-details {
+  grid-column: 1 / -1;
+  padding: 28px 42px 34px;
+  margin-top: -12px;
+
+  background: #fbf7f2;
+  border-top: 1px solid #e7e2db;
+  color: #454545;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.arrow-button {
+  position: absolute;
+
+  bottom: 36px;
+  right: 36px;
+
+  width: 50px;
+  height: 50px;
+
+  border-radius: 50%;
+
+  border: 1px solid rgba(215, 38, 38, 0.08);
+
+  background: #faf7f4;
+
+  color: var(--primary-red);
+
+  font-size: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+//   transition: 0.25s ease, transform 0.25s ease;
+}
+
+.arrow-button:hover {
+  background: var(--primary-red);
+  color: white;
+
+}
+
+.arrow-button.open {
+  background: var(--primary-red);
+  color: white;
+}
+
+.arrow-icon {
+  font-size: 28px;
+  line-height: 1;
+}
+
+@media (max-width: 1200px) {
+
+  .service-card {
+    grid-template-columns: 1fr;
+  }
+
+  .service-image {
+    height: 320px;
+  }
+
+  .service-text {
+
+    h3 {
+      font-size: 28px;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+
+  .service-content {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .arrow-button {
+    position: relative;
+
+    bottom: unset;
+    right: unset;
+
+    margin-top: 24px;
+  }
+
+  .service-text {
+
+    h3 {
+      font-size: 22px;
+    }
+
+    p {
+      font-size: 16px;
+    }
+  }
+}

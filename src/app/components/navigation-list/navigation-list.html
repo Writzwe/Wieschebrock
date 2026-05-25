@@ -1,0 +1,52 @@
+<header class="navbar">
+
+  <div class="container navbar-inner">
+
+    <!-- LOGO -->
+
+    <div class="logo">
+
+      <div class="logo-text">
+        <img src="assets/images/logo-gross.png" alt="Martin Wieschebrock" class="logo-img">
+      </div>
+
+    </div>
+
+    <!-- NAVIGATION -->
+
+    <nav class="nav-links">
+
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+        Startseite
+      </a>
+
+      <a routerLink="/leistungen" routerLinkActive="active">
+        Leistungen
+      </a>
+
+
+      <a  routerLink="/ueber-uns" routerLinkActive="active">
+        Über uns
+      </a>
+
+      <a routerLink="/jobs" routerLinkActive="active">
+        Jobs
+      </a>
+
+   
+
+    </nav>
+
+    <!-- CTA -->
+
+<a
+  routerLink="/kontakt"
+  routerLinkActive="nav-btn-active"
+  class="nav-btn"
+>
+  <span>Kontakt</span>
+</a>
+
+  </div>
+
+</header>

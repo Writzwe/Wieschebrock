@@ -1,0 +1,45 @@
+<section class="services-page">
+
+  <div class="container">
+
+    <!-- HEADER -->
+
+    <div class="services-header">
+
+      <span>
+        UNSERE LEISTUNGEN
+      </span>
+
+      <h1>
+        LÖSUNGEN, DIE BEGEISTERN.
+      </h1>
+
+      <p>
+        Ob gemütlicher Ofen, effiziente Heiztechnik oder ein sicherer
+        Schornstein – wir bieten maßgeschneiderte Lösungen mit
+        Qualität und Leidenschaft.
+      </p>
+
+    </div>
+
+    <!-- GRID -->
+
+    <div class="services-grid">
+@for (service of services; track service.title) {
+
+  <app-leistungen-karte
+    [title]="service.title"
+    [description]="service.description"
+    [imageUrl]="service.imageUrl"
+    [iconUrl]="service.iconUrl"
+    [details]="service.details">
+  </app-leistungen-karte>
+
+}
+ 
+
+    </div>
+
+  </div>
+
+</section>

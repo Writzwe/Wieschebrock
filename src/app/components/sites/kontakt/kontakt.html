@@ -1,0 +1,112 @@
+<section class="contact-page">
+
+  <div class="container">
+
+    <!-- HERO -->
+
+    <div class="contact-hero">
+
+      <span class="section-label">
+        KONTAKT
+      </span>
+
+      <h1>
+        WIR SIND FÜR SIE DA.
+      </h1>
+
+      <h2>
+        PERSÖNLICH. ZUVERLÄSSIG. NAH.
+      </h2>
+
+      <div class="headline-line"></div>
+
+      <div class="contact-text">
+
+        <p>
+          Haben Sie Fragen zu unseren Leistungen
+          oder wünschen Sie eine persönliche Beratung?
+        </p>
+
+        <p>
+          Wir freuen uns auf Ihre Nachricht oder Ihren Anruf.
+        </p>
+
+      </div>
+
+      <div class="handwriting">
+        Wir beraten Sie gerne!
+      </div>
+
+    </div>
+
+    <!-- CONTACT CARDS -->
+
+    <div class="contact-cards">
+
+      @for(card of contactCards; track card.title) {
+
+        <div class="contact-card">
+
+          <div class="card-icon">
+            {{ card.icon }}
+          </div>
+
+          <div class="card-content">
+
+            <h3>
+              {{ card.title }}
+            </h3>
+
+            <div class="card-line"></div>
+
+            <p>
+              {{ card.value }}
+            </p>
+
+          </div>
+
+        </div>
+
+      }
+
+    </div>
+
+    <!-- INFO BOX -->
+
+    <div class="info-box">
+
+      <div class="info-left">
+
+        <div class="info-icon">
+          i
+        </div>
+
+        <div class="info-content">
+
+          <h3>
+            HINWEIS FÜR IHRE KONTAKTAUFNAHME
+          </h3>
+
+          <p>
+            Um Ihnen eine bessere und schnellere Rückmeldung
+            ermöglichen zu können, geben Sie bei Ihrer
+            Kontaktaufnahme bitte alle relevanten Informationen an –
+            wie Ihre
+            <span>Adresse</span>,
+            <span>vollständige Kontaktdaten</span>
+            sowie ggf.
+            <span>Daten Ihrer vorhandenen Geräte.</span>
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- BOTTOM BOX -->
+
+   
+  </div>
+
+</section>

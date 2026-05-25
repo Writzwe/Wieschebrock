@@ -1,0 +1,55 @@
+<div class="service-card">
+
+  <!-- IMAGE -->
+
+  <div class="service-image">
+
+    <img
+      [src]="imageUrl()"
+      [alt]="title()"
+    >
+
+  </div>
+
+  <!-- CONTENT -->
+
+  <div class="service-content">
+
+    <div class="icon-circle">
+
+      <img
+        [src]="iconUrl()"
+        alt="Icon"
+      >
+
+    </div>
+
+    <div class="service-text">
+
+      <h3>
+        {{ title() }}
+      </h3>
+
+      <div class="line"></div>
+
+      <p>
+        {{ description() }}
+      </p>
+
+    </div>
+
+    <button mat-mini-fab color="primary" aria-label="Toggle details" class="arrow-button" type="button" (click)="toggleDetails()" [attr.aria-expanded]="isExpanded" [class.open]="isExpanded">
+      <mat-icon>{{ isExpanded ? 'arrow_upward' : 'arrow_downward' }}</mat-icon>
+    </button>
+
+  </div>
+
+@if (isExpanded) {
+      <div class="service-details" >
+    <p>
+      {{ details() }}
+    </p>
+  </div>
+}
+
+</div>
